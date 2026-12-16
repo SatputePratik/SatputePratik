@@ -100,7 +100,7 @@ React.js · Next.js · HTML · CSS · Tailwind CSS
 
 **Generative AI & Machine Learning**
 
-LLMs · RAG · LangChain · LangGraph · Hugging Face · PyTorch · QLoRA · Prompt Engineering · OpenAI · Gemini · LLaMA · Mistral
+
 ![LLMs](https://img.shields.io/badge/LLMs-7c3aed?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-6d28d9?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
