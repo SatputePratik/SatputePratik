@@ -209,7 +209,7 @@ React.js · Next.js · HTML · CSS · Tailwind CSS
 ## 📈 GitHub Stats
 
 ### 📚 Currently Exploring
-<div align="start">
+<div align="center">
 
 - Advanced Agentic AI architectures
 - Multi-agent systems and orchestration
