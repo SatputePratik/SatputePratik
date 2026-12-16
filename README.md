@@ -91,12 +91,12 @@ Docker, AWS, GPU-based model deployment, REST APIs, and production inference.
 **Languages & Backend**
 
 Python · JavaScript · Node.js · Flask · FastAPI
-<img src="https://skillicons.io/icons?i=python,js,nodejs,flask,fastapi&perline=10" alt="Languages and backend" />
+
 
 **Frontend**
 
 React.js · Next.js · HTML · CSS · Tailwind CSS
-<img src="https://skillicons.io/icons?i=react,nextjs,html,css,tailwind&perline=10" alt="Frontend" />
+
 
 **Generative AI & Machine Learning**
 
@@ -116,7 +116,7 @@ React.js · Next.js · HTML · CSS · Tailwind CSS
 
 **Vector Databases & Data**
 
-Qdrant · Milvus · Astra DB · MongoDB · PostgreSQL · Sentence Transformers
+
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
 ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge)
 ![Astra DB](https://img.shields.io/badge/Astra%20DB-0F2B46?style=for-the-badge)
@@ -126,9 +126,6 @@ Qdrant · Milvus · Astra DB · MongoDB · PostgreSQL · Sentence Transformers
 
 **Cloud & DevOps**
 
-AWS · EC2 · S3 · Docker · REST APIs · GPU Inference
-<img src="https://skillicons.io/icons?i=aws,docker&perline=10" alt="Cloud and DevOps" />
-
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge)
@@ -137,11 +134,7 @@ AWS · EC2 · S3 · Docker · REST APIs · GPU Inference
 ---
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
 
-### 💡 Featured Projects
-<!-- ========================= PROJECTS ========================= -->
 
-#### 1. Witnessly – AI-Powered Legal Expert Discovery
-An AI-powered platform that helps users discover relevant legal experts using intelligent search and semantic matching.
 ## 💡 Featured Projects
 
 ### 1. Witnessly – AI-Powered Legal Expert Discovery
@@ -158,8 +151,7 @@ An AI-powered platform that helps users discover relevant legal experts using in
 
 <br/>
 
-#### 2. JTAdmin – Intelligent JSON Mapping Engine
-An AI-powered JSON mapping backend designed to automate complex data transformation and mapping workflows.
+
 ### 2. JTAdmin – Intelligent JSON Mapping Engine
 > An AI-powered JSON mapping backend designed to automate complex data transformation and mapping workflows.
 
@@ -171,9 +163,7 @@ An AI-powered JSON mapping backend designed to automate complex data transformat
 **Technologies:** Python, LLMs, RAG, Vector Databases, JSON, Backend APIs.
 **Technologies:** `Python` · `LLMs` · `RAG` · `Vector Databases` · `JSON` · `Backend APIs`
 
-#### 3. Kimmymae AI – Self-Hosted RAG Chatbot
-A private knowledge-based chatbot built using locally hosted open-source language models.
-<br/>
+
 
 ### 3. Kimmymae AI – Self-Hosted RAG Chatbot
 > A private knowledge-based chatbot built using locally hosted open-source language models.
@@ -219,7 +209,7 @@ A private knowledge-based chatbot built using locally hosted open-source languag
 ## 📈 GitHub Stats
 
 ### 📚 Currently Exploring
-<div align="center">
+<div align="start">
 
 - Advanced Agentic AI architectures
 - Multi-agent systems and orchestration
