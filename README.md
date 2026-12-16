@@ -211,11 +211,6 @@ React.js · Next.js · HTML · CSS · Tailwind CSS
 ### 📚 Currently Exploring
 <div align="center">
 
-- Advanced Agentic AI architectures
-- Multi-agent systems and orchestration
-- Advanced RAG and retrieval optimization
-- LLM evaluation and observability
-- Scalable AI inference and deployment
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=SatputePratik&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatputePratik&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
